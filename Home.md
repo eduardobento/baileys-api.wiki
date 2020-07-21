@@ -15,3 +15,5 @@ Teste teste test
 blabla
 
 [[Nova página]]
+
+!teste.jpg
